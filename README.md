@@ -1,14 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:0D1117&height=200&section=header&text=Aoun%20Abbas&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Computer%20Vision%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=58&descSize=17" alt="Aoun Abbas — AI & Computer Vision • Full-Stack Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:0D1117&height=200&section=header&text=Aoun%20Abbas&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20Student%20%7C%20Computer%20Vision%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=17" alt="Aoun Abbas" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=BS-AI+Student+%40+DHA+Suffa+University;Real-Time+Computer+Vision+%26+Deep+Learning;Full-Stack+Web+Systems+with+Laravel+%26+JS" alt="Typing SVG" />
 </p>
 
 </div>
-
----
 
 ## 👋 About Me
 
@@ -19,7 +17,7 @@ I'm **Aoun Abbas**, a 6th-semester **BS Artificial Intelligence** student at **D
 - 💬 **Ask Me About:** Python, OpenCV, Laravel, JavaScript, and healthcare/academic management systems
 - 📍 **Location:** Karachi, Pakistan · Open to internships, research, and collaborative projects
 
----
+<br>
 
 ## 🛠️ Tech Stack
 
@@ -42,19 +40,19 @@ I'm **Aoun Abbas**, a 6th-semester **BS Artificial Intelligence** student at **D
 
 </div>
 
----
+<br>
 
 ## 🚀 Featured Projects
 
-| Project | Overview | Stack & Focus |
+| Project | Overview | Stack |
 | :--- | :--- | :--- |
-| **[Face Detection & Recognition](https://github.com/Star-QuantumPixel/Face-Detection)** | Modular computer vision pipeline for real-time face tracking and identification, featuring dual detection strategies (Haar Cascade & DNN SSD), SFace deep learning recognition, and a REST API. | `Python` `OpenCV` `REST API` |
-| **[Medical Appointments System](https://github.com/Star-QuantumPixel/Medical-Appointments)** | Full-stack clinical scheduling platform with smart appointment management, secure patient records, and automated PDF invoice generation. | `Laravel` `Tailwind CSS` |
-| **[Hand-Tracking Audio Controller](https://github.com/Star-QuantumPixel/Star-QuantumPixel-Hand-Tracking-Audio)** | Interactive gesture-driven interface for controlling real-time audio playback and parameters via webcam hand tracking. | `JavaScript` `Computer Vision` |
-| **[Student Management System](https://github.com/Star-QuantumPixel/Student_management_System)** | Web-based academic administration portal for managing student records, enrollment data, and institutional workflows. | `Laravel` `Blade` `PHP` |
-| **[Student Registry](https://github.com/Star-QuantumPixel/StudentRegistry)** | Lightweight student data registry designed for structured record storage, lookup, and academic roster management. | `Data Management` `CRUD` |
+| **[Face&nbsp;Detection](https://github.com/Star-QuantumPixel/Face-Detection)** | Modular computer vision pipeline for real-time face tracking and identification with dual detection (Haar & DNN SSD), SFace recognition, and a REST API. | `Python` `OpenCV` |
+| **[Medical&nbsp;Appointments](https://github.com/Star-QuantumPixel/Medical-Appointments)** | Full-stack clinical scheduling platform featuring smart appointment management, secure patient records, and automated PDF billing. | `Laravel` `Tailwind` |
+| **[Hand-Tracking&nbsp;Audio](https://github.com/Star-QuantumPixel/Star-QuantumPixel-Hand-Tracking-Audio)** | Interactive gesture-driven interface for controlling real-time audio playback and parameters via webcam hand tracking. | `JavaScript` `CV` |
+| **[Student&nbsp;Management](https://github.com/Star-QuantumPixel/Student_management_System)** | Web-based academic administration portal for managing student records, enrollment data, and institutional workflows. | `Laravel` `Blade` |
+| **[Student&nbsp;Registry](https://github.com/Star-QuantumPixel/StudentRegistry)** | Lightweight student data registry designed for structured record storage, lookup, and academic roster management. | `CRUD` `Registry` |
 
----
+<br>
 
 ## 📊 GitHub Activity
 
@@ -74,13 +72,13 @@ I'm **Aoun Abbas**, a 6th-semester **BS Artificial Intelligence** student at **D
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Star-QuantumPixel&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Star-QuantumPixel&theme=default&hide_border=true&ring=1F6FEB&fire=1F6FEB&currStreakLabel=1F6FEB" />
-    <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Star-QuantumPixel&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Contribution Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Star-QuantumPixel&theme=github-dark-blue&background=0D1117&border=30363D&border_radius=6&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Star-QuantumPixel&theme=default&border=D0D7DE&border_radius=6&ring=1F6FEB&fire=1F6FEB&currStreakLabel=1F6FEB" />
+    <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Star-QuantumPixel&theme=github-dark-blue&background=0D1117&border=30363D&border_radius=6&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Contribution Streak" />
   </picture>
 </p>
 
----
+<br>
 
 ## 📫 Connect With Me
 
